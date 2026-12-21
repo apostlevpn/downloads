@@ -4,7 +4,7 @@
 | macOS | 1.0.0 (26) | 2026-12-21 | [ApostleVPN-1.0.0-26.dmg](https://github.com/apostlevpn/downloads/releases/download/mac-1.0.0-26/ApostleVPN-1.0.0-26.dmg) |
 | Windows | — | — | скоро / soon |
 | Linux | — | — | скоро / soon |
-| Android | — | — | скоро / soon |
+| Android | 1.0.0 (26) | 2026-12-21 | [ApostleVPN-arm64-v8a-1.0.0-26.apk](https://github.com/apostlevpn/downloads/releases/download/android-1.0.0-26/ApostleVPN-arm64-v8a-1.0.0-26.apk) |
 <!-- /catalog -->
 
 # Apostle VPN — официальные сборки
