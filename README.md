@@ -1,7 +1,7 @@
 <!-- catalog -->
 | Система / System | Версия / Version | Дата / Date | Файл / File |
 |---|---|---|---|
-| macOS | 1.0.0 (25) | 2026-12-19 | [ApostleVPN-1.0.0-25.dmg](https://github.com/apostlevpn/downloads/releases/download/mac-1.0.0-25/ApostleVPN-1.0.0-25.dmg) |
+| macOS | 1.0.0 (26) | 2026-12-21 | [ApostleVPN-1.0.0-26.dmg](https://github.com/apostlevpn/downloads/releases/download/mac-1.0.0-26/ApostleVPN-1.0.0-26.dmg) |
 | Windows | — | — | скоро / soon |
 | Linux | — | — | скоро / soon |
 | Android | — | — | скоро / soon |
