@@ -3,7 +3,7 @@
 |---|---|---|---|
 | macOS | 1.0.0 (27) | 2026-12-24 | [ApostleVPN-1.0.0-27.dmg](https://github.com/apostlevpn/downloads/releases/download/mac-1.0.0-27/ApostleVPN-1.0.0-27.dmg) |
 | Windows | — | — | скоро / soon |
-| Linux | — | — | скоро / soon |
+| Linux | 1.0.0 (27) | 2026-12-24 | [ApostleVPN-x64-1.0.0-27.deb](https://github.com/apostlevpn/downloads/releases/download/linux-1.0.0-27/ApostleVPN-x64-1.0.0-27.deb) |
 | Android | 1.0.0 (27) | 2026-12-24 | [ApostleVPN-arm64-v8a-1.0.0-27.apk](https://github.com/apostlevpn/downloads/releases/download/android-1.0.0-27/ApostleVPN-arm64-v8a-1.0.0-27.apk) |
 <!-- /catalog -->
 
