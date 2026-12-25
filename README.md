@@ -2,7 +2,7 @@
 | Система / System | Версия / Version | Дата / Date | Скачать / Download |
 |---|---|---|---|
 | macOS (Intel + Apple Silicon) | 1.0.0 (28) | 2026-12-25 | [.dmg](https://github.com/apostlevpn/downloads/releases/download/mac-1.0.0-28/ApostleVPN-1.0.0-28.dmg) |
-| Windows x64 | 1.0.0 (27) | 2026-12-24 | [.exe](https://github.com/apostlevpn/downloads/releases/download/win-1.0.0-27/ApostleVPN-x64-1.0.0-27.exe) |
+| Windows x64 | 1.0.0 (28) | 2026-12-25 | [.exe](https://github.com/apostlevpn/downloads/releases/download/win-1.0.0-28/ApostleVPN-x64-1.0.0-28.exe) |
 | Windows ARM64 | 1.0.0 (27) | 2026-12-24 | [.exe](https://github.com/apostlevpn/downloads/releases/download/win-1.0.0-27/ApostleVPN-arm64-1.0.0-27.exe) |
 | Linux x64 | 1.0.0 (28) | 2026-12-25 | [.deb](https://github.com/apostlevpn/downloads/releases/download/linux-1.0.0-28/ApostleVPN-x64-1.0.0-28.deb) · [.rpm](https://github.com/apostlevpn/downloads/releases/download/linux-1.0.0-28/ApostleVPN-x64-1.0.0-28.rpm) |
 | Linux ARM64 | 1.0.0 (28) | 2026-12-25 | [.deb](https://github.com/apostlevpn/downloads/releases/download/linux-1.0.0-28/ApostleVPN-arm64-1.0.0-28.deb) · [.rpm](https://github.com/apostlevpn/downloads/releases/download/linux-1.0.0-28/ApostleVPN-arm64-1.0.0-28.rpm) |
