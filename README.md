@@ -3,7 +3,7 @@
 |---|---|---|---|
 | macOS (Intel + Apple Silicon) | 1.0.0 (29) | 2026-12-26 | [.dmg](https://github.com/apostlevpn/downloads/releases/download/mac-1.0.0-29/ApostleVPN-1.0.0-29.dmg) |
 | Windows x64 | 1.0.0 (29) | 2026-12-26 | [.exe](https://github.com/apostlevpn/downloads/releases/download/win-1.0.0-29/ApostleVPN-x64-1.0.0-29.exe) |
-| Windows ARM64 | 1.0.0 (28) | 2026-12-25 | [.exe](https://github.com/apostlevpn/downloads/releases/download/win-1.0.0-28/ApostleVPN-arm64-1.0.0-28.exe) |
+| Windows ARM64 | 1.0.0 (29) | 2026-12-26 | [.exe](https://github.com/apostlevpn/downloads/releases/download/win-1.0.0-29/ApostleVPN-arm64-1.0.0-29.exe) |
 | Linux x64 | 1.0.0 (29) | 2026-12-26 | [.deb](https://github.com/apostlevpn/downloads/releases/download/linux-1.0.0-29/ApostleVPN-x64-1.0.0-29.deb) · [.rpm](https://github.com/apostlevpn/downloads/releases/download/linux-1.0.0-29/ApostleVPN-x64-1.0.0-29.rpm) |
 | Linux ARM64 | 1.0.0 (29) | 2026-12-26 | [.deb](https://github.com/apostlevpn/downloads/releases/download/linux-1.0.0-29/ApostleVPN-arm64-1.0.0-29.deb) · [.rpm](https://github.com/apostlevpn/downloads/releases/download/linux-1.0.0-29/ApostleVPN-arm64-1.0.0-29.rpm) |
 | Android ARM64 (телефоны / phones) | 1.0.0 (29) | 2026-12-26 | [.apk](https://github.com/apostlevpn/downloads/releases/download/android-1.0.0-29/ApostleVPN-arm64-v8a-1.0.0-29.apk) |
