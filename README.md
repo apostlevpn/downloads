@@ -1,7 +1,7 @@
 <!-- catalog -->
 | Система / System | Версия / Version | Дата / Date | Скачать / Download |
 |---|---|---|---|
-| macOS (Intel + Apple Silicon) | 1.0.0 (29) | 2026-12-26 | [.dmg](https://github.com/apostlevpn/downloads/releases/download/mac-1.0.0-29/ApostleVPN-1.0.0-29.dmg) |
+| macOS (Intel + Apple Silicon) | 1.0.0 (30) | 2026-12-27 | [.dmg](https://github.com/apostlevpn/downloads/releases/download/mac-1.0.0-30/ApostleVPN-1.0.0-30.dmg) |
 | Windows x64 | 1.0.0 (29) | 2026-12-26 | [.exe](https://github.com/apostlevpn/downloads/releases/download/win-1.0.0-29/ApostleVPN-x64-1.0.0-29.exe) |
 | Windows ARM64 | 1.0.0 (29) | 2026-12-26 | [.exe](https://github.com/apostlevpn/downloads/releases/download/win-1.0.0-29/ApostleVPN-arm64-1.0.0-29.exe) |
 | Linux x64 | 1.0.0 (30) | 2026-12-27 | [.deb](https://github.com/apostlevpn/downloads/releases/download/linux-1.0.0-30/ApostleVPN-x64-1.0.0-30.deb) · [.rpm](https://github.com/apostlevpn/downloads/releases/download/linux-1.0.0-30/ApostleVPN-x64-1.0.0-30.rpm) |
